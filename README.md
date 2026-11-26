@@ -24,6 +24,7 @@ A mobile-first trip planner: places on a map, a day-by-day itinerary, routes and
 | Project | What it shows | Stack |
 | --- | --- | --- |
 | [python-academy](https://github.com/frandigon6alves/python-academy) · [demo](https://python-academy-omega.vercel.app/en) | Gamified, bilingual academy: courses, quizzes, exams, certificates, XP and quests | Next.js, TanStack Query, FastAPI, SQLAlchemy, PostgreSQL |
+| [encore](https://github.com/frandigon6alves/encore) | Album diary on an event-driven backend: REST + GraphQL API, gRPC recommender, RabbitMQ worker fed by a transactional outbox (retries, DLQ, idempotent consumer), one trace across HTTP, queue and worker | C# / .NET 10, PostgreSQL (EF Core, Dapper), RabbitMQ, Redis, OpenTelemetry, React |
 | **Vocal Trainer** _(in progress, private)_ | Voice training app with real-time pitch detection (YIN), offline-first, cloud sync with conflict detection | React Native, Expo, SQLite, Node.js (Hono) |
 | [split-the-bill](https://github.com/frandigon6alves/split-the-bill) · [demo](https://frandigon6alves.github.io/split-the-bill/) | Group expense splitter with a minimal-settlements algorithm | React 19, TypeScript, Vite, Vitest |
 | [bookmarks-api](https://github.com/frandigon6alves/bookmarks-api) | REST API with RFC 9457 errors translated per `Accept-Language` | PHP 8.4, Slim, PHPUnit, PHPStan max |
