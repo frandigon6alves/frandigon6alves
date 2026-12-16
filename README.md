@@ -23,6 +23,7 @@ A mobile-first trip planner: places on a map, a day-by-day itinerary, routes and
 
 | Project | What it shows | Stack |
 | --- | --- | --- |
+| [metal-oracle](https://github.com/frandigon6alves/metal-oracle) | Agent that answers questions about metal bands and concerts from MusicBrainz and setlist.fm, with every tool call shown live. Grounding is checked in code, evals are graded by code and caught the model inventing facts, and the same tools run as an MCP server. Free to run on a local model | Next.js, TypeScript, Ollama, MCP, Playwright, Lighthouse CI |
 | [python-academy](https://github.com/frandigon6alves/python-academy) · [demo](https://python-academy-omega.vercel.app/en) | Gamified, bilingual academy: courses, quizzes, exams, certificates, XP and quests | Next.js, TanStack Query, FastAPI, SQLAlchemy, PostgreSQL |
 | [encore](https://github.com/frandigon6alves/encore) | Album diary on an event-driven backend: REST + GraphQL API, gRPC recommender, RabbitMQ worker fed by a transactional outbox (retries, DLQ, idempotent consumer), one trace across HTTP, queue and worker | C# / .NET 10, PostgreSQL (EF Core, Dapper), RabbitMQ, Redis, OpenTelemetry, React |
 | **Vocal Trainer** _(in progress, private)_ | Voice training app with real-time pitch detection (YIN), offline-first, cloud sync with conflict detection | React Native, Expo, SQLite, Node.js (Hono) |
